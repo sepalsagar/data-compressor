@@ -1,0 +1,38 @@
+[
+  {
+    "summary_file": "sample.bin",
+    "best_ratio_profile": "balanced:chain8:w4",
+    "best_ratio": 0.1220703125,
+    "fastest_compress_profile": "balanced:chain64:w4",
+    "compress_s": 0.01916480000363663,
+    "fastest_decompress_profile": "balanced:chain64:w4",
+    "decompress_s": 0.008230000006733462
+  },
+  {
+    "summary_file": "sample.json",
+    "best_ratio_profile": "balanced:chain8:w4",
+    "best_ratio": 1.1219512195121952,
+    "fastest_compress_profile": "balanced:chain8:w4",
+    "compress_s": 0.004956299992045388,
+    "fastest_decompress_profile": "balanced:chain8:w4",
+    "decompress_s": 0.004294800019124523
+  },
+  {
+    "summary_file": "sample.log",
+    "best_ratio_profile": "balanced:chain8:w4",
+    "best_ratio": 1.1166666666666667,
+    "fastest_compress_profile": "balanced:chain64:w4",
+    "compress_s": 0.00429670000448823,
+    "fastest_decompress_profile": "balanced:chain8:w4",
+    "decompress_s": 0.004291399993235245
+  },
+  {
+    "summary_file": "sample.txt",
+    "best_ratio_profile": "balanced:chain8:w4",
+    "best_ratio": 1.1245551601423487,
+    "fastest_compress_profile": "balanced:chain64:w4",
+    "compress_s": 0.004205200006254017,
+    "fastest_decompress_profile": "balanced:chain8:w4",
+    "decompress_s": 0.004334700002800673
+  }
+]

@@ -1,0 +1,4 @@
+This compressor uses an LZ77 token stream followed by canonical Huffman coding.
+This line is repeated to improve compression effectiveness.
+This compressor uses an LZ77 token stream followed by canonical Huffman coding.
+This line is repeated to improve compression effectiveness.

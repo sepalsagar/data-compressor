@@ -1,0 +1,5 @@
+summary_file,best_ratio_profile,best_ratio,fastest_compress_profile,compress_s,fastest_decompress_profile,decompress_s
+sample.bin,balanced:chain8,0.1220703125,balanced:chain64,0.014016800007084385,balanced:chain24,0.006954400014365092
+sample.json,balanced:chain8,1.1219512195121952,balanced:chain24,0.001994399994146079,balanced:chain24,0.002202100004069507
+sample.log,balanced:chain8,1.1166666666666667,balanced:chain8,0.002078399993479252,balanced:chain8,0.0024883000005502254
+sample.txt,balanced:chain8,1.1245551601423487,balanced:chain24,0.002005499991355464,balanced:chain8,0.0024341999960597605

@@ -1,0 +1,6 @@
+[
+  {"id": 1, "event": "login", "status": "ok", "role": "admin"},
+  {"id": 2, "event": "fetch_profile", "status": "ok", "role": "admin"},
+  {"id": 3, "event": "fetch_orders", "status": "timeout", "role": "admin"},
+  {"id": 4, "event": "fetch_orders", "status": "ok", "role": "admin"}
+]

@@ -1,0 +1,70 @@
+from __future__ import annotations
+
+import argparse
+import sys
+import time
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from compressor.codec import compress_file, decompress_file
+
+
+def benchmark_file(path: Path, out_dir: Path) -> dict[str, float | int | str]:
+    comp_path = out_dir / f"{path.name}.dcmp"
+    dec_path = out_dir / f"{path.name}.out"
+
+    start = time.perf_counter()
+    compress_file(path, comp_path)
+    compress_time = time.perf_counter() - start
+
+    start = time.perf_counter()
+    decompress_file(comp_path, dec_path)
+    decompress_time = time.perf_counter() - start
+
+    original = path.stat().st_size
+    compressed = comp_path.stat().st_size
+    ratio = compressed / original if original else 1.0
+
+    if dec_path.read_bytes() != path.read_bytes():
+        raise RuntimeError(f"round-trip mismatch for {path}")
+
+    return {
+        "file": path.name,
+        "original": original,
+        "compressed": compressed,
+        "ratio": ratio,
+        "compress_time": compress_time,
+        "decompress_time": decompress_time,
+    }
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Benchmark compressor on a corpus")
+    parser.add_argument("--corpus", default="bench", help="Directory containing files to benchmark")
+    parser.add_argument("--out", default="bench/.out", help="Directory for temporary outputs")
+    args = parser.parse_args()
+
+    corpus_dir = Path(args.corpus)
+    out_dir = Path(args.out)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    files = [p for p in corpus_dir.iterdir() if p.is_file() and not p.name.endswith(".dcmp")]
+    if not files:
+        raise RuntimeError(f"no files found in {corpus_dir}")
+
+    print("file\toriginal\tcompressed\tratio\tcompress_s\tdecompress_s")
+    for f in sorted(files):
+        row = benchmark_file(f, out_dir)
+        print(
+            f"{row['file']}\t{row['original']}\t{row['compressed']}\t{row['ratio']:.3f}\t"
+            f"{row['compress_time']:.4f}\t{row['decompress_time']:.4f}"
+        )
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

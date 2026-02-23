@@ -1,0 +1,162 @@
+[
+  {
+    "file": "sample.bin",
+    "level": "fast",
+    "max_chain": "8",
+    "original": 8192,
+    "compressed": 1077,
+    "ratio": 0.1314697265625,
+    "compress_time": 0.015648000000510365,
+    "decompress_time": 0.023543700022855774
+  },
+  {
+    "file": "sample.bin",
+    "level": "fast",
+    "max_chain": "64",
+    "original": 8192,
+    "compressed": 1077,
+    "ratio": 0.1314697265625,
+    "compress_time": 0.017120600008638576,
+    "decompress_time": 0.009398100024554878
+  },
+  {
+    "file": "sample.bin",
+    "level": "balanced",
+    "max_chain": "8",
+    "original": 8192,
+    "compressed": 1000,
+    "ratio": 0.1220703125,
+    "compress_time": 0.020254199975170195,
+    "decompress_time": 0.00674579999758862
+  },
+  {
+    "file": "sample.bin",
+    "level": "balanced",
+    "max_chain": "64",
+    "original": 8192,
+    "compressed": 1000,
+    "ratio": 0.1220703125,
+    "compress_time": 0.013301700004376471,
+    "decompress_time": 0.007945599994855002
+  },
+  {
+    "file": "sample.json",
+    "level": "fast",
+    "max_chain": "8",
+    "original": 287,
+    "compressed": 322,
+    "ratio": 1.1219512195121952,
+    "compress_time": 0.002014099998632446,
+    "decompress_time": 0.00273499998729676
+  },
+  {
+    "file": "sample.json",
+    "level": "fast",
+    "max_chain": "64",
+    "original": 287,
+    "compressed": 322,
+    "ratio": 1.1219512195121952,
+    "compress_time": 0.0024161000037565827,
+    "decompress_time": 0.0028670999745372683
+  },
+  {
+    "file": "sample.json",
+    "level": "balanced",
+    "max_chain": "8",
+    "original": 287,
+    "compressed": 322,
+    "ratio": 1.1219512195121952,
+    "compress_time": 0.002610299998195842,
+    "decompress_time": 0.002834399987477809
+  },
+  {
+    "file": "sample.json",
+    "level": "balanced",
+    "max_chain": "64",
+    "original": 287,
+    "compressed": 322,
+    "ratio": 1.1219512195121952,
+    "compress_time": 0.002468700025929138,
+    "decompress_time": 0.0030236000020522624
+  },
+  {
+    "file": "sample.log",
+    "level": "fast",
+    "max_chain": "8",
+    "original": 300,
+    "compressed": 335,
+    "ratio": 1.1166666666666667,
+    "compress_time": 0.0020272999827284366,
+    "decompress_time": 0.002348700014408678
+  },
+  {
+    "file": "sample.log",
+    "level": "fast",
+    "max_chain": "64",
+    "original": 300,
+    "compressed": 335,
+    "ratio": 1.1166666666666667,
+    "compress_time": 0.0023016999766696244,
+    "decompress_time": 0.0025693000061437488
+  },
+  {
+    "file": "sample.log",
+    "level": "balanced",
+    "max_chain": "8",
+    "original": 300,
+    "compressed": 335,
+    "ratio": 1.1166666666666667,
+    "compress_time": 0.0022475000005215406,
+    "decompress_time": 0.0024778999795671552
+  },
+  {
+    "file": "sample.log",
+    "level": "balanced",
+    "max_chain": "64",
+    "original": 300,
+    "compressed": 335,
+    "ratio": 1.1166666666666667,
+    "compress_time": 0.0022874999849591404,
+    "decompress_time": 0.002344200009247288
+  },
+  {
+    "file": "sample.txt",
+    "level": "fast",
+    "max_chain": "8",
+    "original": 281,
+    "compressed": 316,
+    "ratio": 1.1245551601423487,
+    "compress_time": 0.002319200022611767,
+    "decompress_time": 0.0019728000042960048
+  },
+  {
+    "file": "sample.txt",
+    "level": "fast",
+    "max_chain": "64",
+    "original": 281,
+    "compressed": 316,
+    "ratio": 1.1245551601423487,
+    "compress_time": 0.002388799999607727,
+    "decompress_time": 0.002462000004015863
+  },
+  {
+    "file": "sample.txt",
+    "level": "balanced",
+    "max_chain": "8",
+    "original": 281,
+    "compressed": 316,
+    "ratio": 1.1245551601423487,
+    "compress_time": 0.0023483999830204993,
+    "decompress_time": 0.0027611000114120543
+  },
+  {
+    "file": "sample.txt",
+    "level": "balanced",
+    "max_chain": "64",
+    "original": 281,
+    "compressed": 316,
+    "ratio": 1.1245551601423487,
+    "compress_time": 0.002747599995927885,
+    "decompress_time": 0.002699200005736202
+  }
+]

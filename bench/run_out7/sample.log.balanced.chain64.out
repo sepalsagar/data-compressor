@@ -1,0 +1,4 @@
+2026-01-01 00:00:00 INFO service=api user=42 action=login status=ok
+2026-01-01 00:00:01 INFO service=api user=42 action=fetch_profile status=ok
+2026-01-01 00:00:02 WARN service=api user=42 action=fetch_orders status=timeout
+2026-01-01 00:00:03 INFO service=api user=42 action=fetch_orders status=ok

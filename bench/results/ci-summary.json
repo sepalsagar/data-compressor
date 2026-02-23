@@ -1,0 +1,38 @@
+[
+  {
+    "summary_file": "sample.bin",
+    "best_ratio_profile": "balanced:chain8",
+    "best_ratio": 0.1220703125,
+    "fastest_compress_profile": "balanced:chain64",
+    "compress_s": 0.01369289998547174,
+    "fastest_decompress_profile": "balanced:chain64",
+    "decompress_s": 0.00856660000863485
+  },
+  {
+    "summary_file": "sample.json",
+    "best_ratio_profile": "balanced:chain8",
+    "best_ratio": 1.1219512195121952,
+    "fastest_compress_profile": "balanced:chain64",
+    "compress_s": 0.0026557999954093248,
+    "fastest_decompress_profile": "balanced:chain64",
+    "decompress_s": 0.0025245000142604113
+  },
+  {
+    "summary_file": "sample.log",
+    "best_ratio_profile": "balanced:chain8",
+    "best_ratio": 1.1166666666666667,
+    "fastest_compress_profile": "balanced:chain64",
+    "compress_s": 0.002204899996286258,
+    "fastest_decompress_profile": "balanced:chain64",
+    "decompress_s": 0.0030576999997720122
+  },
+  {
+    "summary_file": "sample.txt",
+    "best_ratio_profile": "balanced:chain8",
+    "best_ratio": 1.1245551601423487,
+    "fastest_compress_profile": "balanced:chain64",
+    "compress_s": 0.0027740999939851463,
+    "fastest_decompress_profile": "balanced:chain8",
+    "decompress_s": 0.0024462000001221895
+  }
+]
